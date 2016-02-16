@@ -1,4 +1,4 @@
-## Welcome to the repository.prb-security-pack wiki!
+## Phantom Raspberry Blower Security Pack Wiki
 
 * hello-world
 * gps-locator
@@ -9,7 +9,7 @@
 
 This repository contains various security related addons for use with a Raspberry Pi running Kodi. The Raspberry Pi needs to be fitted with the following devices; camera, motion detector, usb modem and GPS.
 
-# gps-locator
+### gps-locator
 Addon for communicating with an Adafruit Ultimate GPS device. Polls the device for current date & time, latitude, longitude, altitude, speed and heading. You can vary how often and for how long to log the details.
 
 dashcam: Addon for recording videos using Raspberry Pi Camera (PiCamera). Triggered by an external switch to start and stop recording to an external USB hard drive.
